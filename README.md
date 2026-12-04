@@ -1,21 +1,33 @@
 # FRAGMENT ZERO: HORIZONTE
 
-**Battle Royale 3D para Roblox Studio — projeto independente em desenvolvimento.**
+**Battle Royale 3D para Roblox — versão de referência v2.7 (em desenvolvimento).**
 
-> **⚠️ DIREITOS AUTORAIS — TODOS OS DIREITOS RESERVADOS**
->
-> O conteúdo original deste projeto **não é open source**. A publicação neste repositório **não autoriza copiar, redistribuir, utilizar em outros jogos nem explorar comercialmente** componentes protegidos sem permissão, ressalvadas as exceções legais e os recursos permitidos pelos Termos do GitHub.
->
-> **Leia o aviso integral em [COPYRIGHT.md](./COPYRIGHT.md).** O uso não autorizado pode ocasionar pedidos de remoção e medidas legais cabíveis, conforme as circunstâncias.
+> **Direitos reservados.** Este repositório é público para apresentação e acompanhamento, mas **não é open source**. Consulte [COPYRIGHT.md](./COPYRIGHT.md). Direitos de terceiros e permissões legais permanecem aplicáveis.
 
-## Sobre o projeto
+## Estado do projeto
 
-FRAGMENT ZERO: HORIZONTE é um Battle Royale experimental desenvolvido para Roblox, com mapa de biomas, sistema de armas, loot, aeronave e paraquedas, prédios exploráveis, clima dinâmico, obby de espera e interface de combate.
+O jogo está sendo desenvolvido no Roblox Studio e inclui mapa explorável com biomas, lobby com obby, avião em movimento, salto com paraquedas, loot, 19 armas, granadas, portas e janelas, zona segura dinâmica, interface compacta e controles de injetor de vida e granada.
 
-**Versão de referência:** v2.7. A publicação do jogo, do código e dos recursos neste repositório está sendo organizada. O funcionamento com 48 jogadores e os sistemas comerciais ainda exigem testes no Roblox Studio e configuração no Creator Dashboard.
+**Importante:** a referência v2.7 passou por verificações estáticas do arquivo e scripts, mas ainda precisa de testes funcionais e de desempenho no Roblox Studio. O limite planejado de 48 jogadores e as compras VIP exigem configuração e validação na Roblox.
 
-## Permissões
+## Estrutura planejada para publicação
 
-Não foi concedida licença de código aberto. Para autorização de uso ou colaboração, contate **@leonardosanders84-netizen** através do GitHub. Componentes e marcas de terceiros permanecem sujeitos a seus próprios direitos e licenças.
+- `game/FragmentZero_Horizonte_v2.7.rbxlx`: arquivo do Roblox Studio.
+- `src/`: espelho de 16 scripts Luau organizados por serviço.
+- `docs/`: inventário e instruções de teste.
 
-**© 2026 — titulares dos direitos dos componentes originais. Todos os direitos reservados.**
+**Os arquivos do jogo ainda não estão anexados neste repositório.** Não confunda a documentação publicada com um build executável. O pacote completo v2.7 foi preparado separadamente para upload. Não publique credenciais, tokens ou recursos de terceiros sem licença.
+
+## Como abrir quando o projeto estiver enviado
+
+1. Baixe o arquivo `.rbxlx` da pasta `game/`.
+2. No Roblox Studio, use **Arquivo → Abrir do arquivo**.
+3. Pressione **Play** e monitore a janela **Saída (Output)**.
+
+Editar arquivos em `src/` não atualiza automaticamente o `.rbxlx`. Será necessário sincronizar com o Studio.
+
+## Direitos
+
+Para pedidos de colaboração ou autorização de uso, contate [@leonardosanders84-netizen](https://github.com/leonardosanders84-netizen).
+
+**© 2026 — titulares dos direitos sobre os componentes originais. Todos os direitos reservados.**

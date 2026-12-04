@@ -1,0 +1,17 @@
+# Roblox Studio temporaries
+*.rbxlx.lock
+*.rbxl.lock
+*.autosave
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+# Secrets / local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+# Rojo and Studio tooling
+sourcemap.json

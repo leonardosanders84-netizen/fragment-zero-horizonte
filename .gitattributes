@@ -1,0 +1,6 @@
+*.rbxlx binary
+*.rbxl binary
+*.mp3 binary
+*.wav binary
+*.luau text eol=lf
+*.md text eol=lf

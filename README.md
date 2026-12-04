@@ -10,18 +10,18 @@ O jogo está sendo desenvolvido no Roblox Studio e inclui mapa explorável com b
 
 **Importante:** a referência v2.7 passou por verificações estáticas do arquivo e scripts, mas ainda precisa de testes funcionais e de desempenho no Roblox Studio. O limite planejado de 48 jogadores e as compras VIP exigem configuração e validação na Roblox.
 
-## Estrutura planejada para publicação
+## Arquivos disponíveis
 
-- `game/FragmentZero_Horizonte_v2.7.rbxlx`: arquivo do Roblox Studio.
-- `src/`: espelho de 16 scripts Luau organizados por serviço.
-- `docs/`: inventário e instruções de teste.
+- [Projeto v2.7 para Roblox Studio](./game/FragmentZero_Horizonte_v2.7.rbxlx): arquivo `.rbxlx`.
+- [`src/`](./src/): cópia de 16 scripts Luau organizados por serviço do Roblox.
+- [`docs/`](./docs/): inventário e instruções de teste.
 
-**Os arquivos do jogo ainda não estão anexados neste repositório.** Não confunda a documentação publicada com um build executável. O pacote completo v2.7 foi preparado separadamente para upload. Não publique credenciais, tokens ou recursos de terceiros sem licença.
+O arquivo `.rbxlx` é uma versão de desenvolvimento para abrir e testar no Roblox Studio, não um link para jogar na plataforma Roblox. Não publique credenciais, tokens ou recursos de terceiros sem licença.
 
-## Como abrir quando o projeto estiver enviado
+## Como abrir e testar no Roblox Studio
 
-1. Baixe o arquivo `.rbxlx` da pasta `game/`.
-2. No Roblox Studio, use **Arquivo → Abrir do arquivo**.
+1. Abra a [página do arquivo `.rbxlx`](./game/FragmentZero_Horizonte_v2.7.rbxlx) no GitHub e clique em **Download raw file**.
+2. No Roblox Studio, use **Arquivo → Abrir do arquivo** e selecione o `.rbxlx` baixado.
 3. Pressione **Play** e monitore a janela **Saída (Output)**.
 
 Editar arquivos em `src/` não atualiza automaticamente o `.rbxlx`. Será necessário sincronizar com o Studio.
